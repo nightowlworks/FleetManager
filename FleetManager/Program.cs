@@ -204,7 +204,7 @@ internal sealed class FirmwareAssignmentDialog : Form
 
 public sealed class FleetManagerForm : Form
 {
-    private const string AppVersion = "1.0.0";
+    private const string AppVersion = "1.2.0";
     private const int DefaultHttpPort = 4000;
     private const int MaxHeaderBytes = 16 * 1024;
 
